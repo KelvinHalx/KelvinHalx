@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Kelvin%20Ndungu%20Wainaina&fontSize=48&fontColor=ffffff&desc=Full-Stack%20Software%20Developer%20%7C%20The%20Newberry%20Institute%20(Georgia)&descAlignY=65&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Kelvin%20Ndungu%20Wainaina&fontSize=48&fontColor=ffffff&desc=Full-Stack%20Software%20Engineer%20%7C%20Building%20Practical%20Systems%20for%20Real%20Decisions&descAlignY=65&animation=fadeIn"
     alt="Header"
   />
 </div>
@@ -9,7 +9,7 @@
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=I+turn+complex+problems+into+clean+maintainable+systems.;I+build+software+that+scales+and+actually+gets+used."
+    src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=I+design+clear+interfaces+for+complex+systems.;I+build+software+meant+to+be+used,+not+just+deployed."
     alt="Typing intro"
   />
 </div>
@@ -25,8 +25,8 @@
     <img src="https://img.shields.io/badge/Portfolio-tendatech.net-FF6B6B?style=flat-square&logo=firefox&logoColor=white" />
   </a>
   &nbsp;
-  <a href="https://linkedin.com/in/KelvinHalx">
-    <img src="https://img.shields.io/badge/LinkedIn-KelvinHalx-4ECDC4?style=flat-square&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/kelvinndungu/">
+    <img src="https://img.shields.io/badge/LinkedIn-Kelvin%20Ndungu-4ECDC4?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
   <a href="https://github.com/KelvinHalx">
@@ -42,15 +42,18 @@
 
 ## About Me
 
-I am a Full-Stack Software Engineer focused on building reliable, human-centered systems.  
-I currently work at **The Newberry Institute**, where I design and maintain platforms that support civic education, community programs, and public-facing digital tools.
+I am a Full-Stack Software Engineer focused on building clear, dependable systems that support real work and real decisions.
 
-I care about clean architecture, readable code, and systems that can survive real users and real traffic.
+I currently work with **The Newberry Institute**, helping design and maintain digital platforms for civic education, community programs, and public-facing initiatives. Alongside this, I co-lead engineering work at **Tenda Tech**, delivering web and mobile systems for organizations operating under real-world constraints.
+
+I am intentionally building toward running a consulting firm in the future. That goal shapes how I work today. I care about structure, trade-offs, documentation, and interfaces that make complex information understandable to non-technical users.
+
+I value clean architecture, readable code, and systems that survive real users, imperfect requirements, and long timelines.
 
 - Location: Nairobi, Kenya  
-- Role: Full-Stack Software Developer  
-- Stack focus: Python, Django, React, JavaScript  
-- Currently learning: Advanced React Native  
+- Focus: Frontend systems, full-stack delivery, usability under constraints  
+- Core stack: Python, Django, React, TypeScript  
+- Currently improving: Advanced React Native and system design  
 - Personal rule: Dark mode is not optional  
 
 ---
@@ -66,22 +69,27 @@ I care about clean architecture, readable code, and systems that can survive rea
 
 ## Tech Stack
 
+Tools I use to design, ship, and maintain production systems:
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,react,js,ts,nodejs,tailwind,postgres,docker,git,vercel&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,django,react,ts,js,nodejs,tailwind,postgres,docker,git,vercel&perline=6" />
 </div>
 
 ---
 
-## Current Projects
+## Selected Projects
 
 **IT Connect**  
-Job, attachment, and scholarship application platform.  
-Built with Laravel for administration and Flutter for mobile access.  
-Designed to connect students, developers, and institutions efficiently.
+A job, attachment, and scholarship platform designed to reduce friction between students and institutions.  
+Built with Laravel for administration and Flutter for cross-platform mobile access.
 
 **Attachment Portal**  
-A Python-based system that simplifies attachment and internship applications.  
-Institutions can publish opportunities and manage applicants in real time.
+A Django-based system that simplifies how institutions publish attachment and internship opportunities.  
+Focused on speed, clarity, and ease of use for non-technical administrators.
+
+**Tafuta App**  
+An Android house-hunting application that translates machine-learning recommendations into understandable user feedback.  
+Built with performance and real-world usage in mind.
 
 ---
 
@@ -105,16 +113,17 @@ Institutions can publish opportunities and manage applicants in real time.
 
 ## Interests
 
-- Application and systems design  
-- Cloud infrastructure  
-- Artificial intelligence and automation  
-- Building tools that solve boring real-world problems  
+- Frontend systems that support judgment and decision-making  
+- Interface design for non-technical users  
+- Internal tools, dashboards, and operational software  
+- Cloud infrastructure and long-term maintainability  
+- Turning messy requirements into usable systems  
 
 ---
 
 ## Let’s Connect
 
-I am always open to collaborating with engineers, designers, and organizations that value thoughtful software and long-term impact.
+I enjoy collaborating with engineers, designers, and organizations that value clarity, structure, and long-term impact.
 
 <div align="center">
   <img
