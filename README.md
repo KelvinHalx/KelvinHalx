@@ -78,8 +78,49 @@ I also volunteer my time. Former **GDSC Core Team Member at Laikipia University*
 <div align="center">
 
 
+<img src="https://skillicons.dev/icons?i=docker,azure,vercel,githubactions" />
+
+<br />
+
+| Platform | Certification |
+|----------|---------------|
+| <img src="https://img.shields.io/badge/CISCO-CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white" /> | Switching, Routing & Wireless Essentials |
+| <img src="https://img.shields.io/badge/CISCO-IoT-00A95C?style=flat-square&logo=arduino&logoColor=white" /> | Introduction to IoT |
+| <img src="https://img.shields.io/badge/DIGITAL_OCEAN-Cloud_Deployment-0080FF?style=flat-square&logo=digitalocean&logoColor=white" /> | Production App Hosting |
+
+</div>
+
+---
+
+## 🏗️ DEPLOYED SYSTEMS
+
+<div align="center">
+
+
+
+</div>
+
+### Tenda Tech Client Platforms
+`Co-Founder & Lead Engineer` `Jan 2025 – Present`
+
 
 <img src="https://skillicons.dev/icons?i=python,django,react,ts,js,nodejs,tailwind,postgres,flutter,html,css,git&perline=6" />
 
 
 
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=KelvinHalx&label=VISITORS_TRACKED&color=6C63FF&style=for-the-badge" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient&customColorList=12" />
+</div>
+
+<!-- 
+  ╔══════════════════════════════════════════════════════════╗
+  ║  END TRANSMISSION                                       ║
+  ║  System ready. Awaiting next connection...              ║
+  ╚══════════════════════════════════════════════════════════╝
+-->
