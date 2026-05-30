@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Kelvin%20Ndungu%20Wainaina&fontSize=48&fontColor=ffffff&desc=Full-Stack%20Software%20Engineer%20%7C%20Building%20Practical%20Systems%20for%20Real%20Decisions&descAlignY=65&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Kelvin%20Ndungu%20Wainaina&fontSize=48&fontColor=ffffff&desc=Senior%20Full-Stack%20%26%20Mobile%20Engineer%20%7C%20Co-Founder%20%40%20Tenda%20Tech&descAlignY=65&animation=fadeIn"
     alt="Header"
   />
 </div>
@@ -9,7 +9,7 @@
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=I+design+clear+interfaces+for+complex+systems.;I+build+software+meant+to+be+used,+not+just+deployed."
+    src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=I+build+systems+that+survive+real+users+and+long+timelines.;Scalable+web+%26+mobile+%E2%80%94+Python%2C+Django%2C+React%2C+React+Native.;Turning+complex+requirements+into+clear%2C+maintainable+software."
     alt="Typing intro"
   />
 </div>
@@ -26,7 +26,7 @@
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/kelvinndungu/">
-    <img src="https://img.shields.io/badge/LinkedIn-Kelvin%20Ndungu-4ECDC4?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-2.6k%20Followers-4ECDC4?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
   <a href="https://github.com/KelvinHalx">
@@ -38,29 +38,33 @@
   <img src="https://komarev.com/ghpvc/?username=KelvinHalx&label=Profile%20Views&color=6C63FF&style=flat-square" />
 </div>
 
+<div align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20Work-On--site%20%7C%20Hybrid%20%7C%20Remote-brightgreen?style=flat-square" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open%20to%20Volunteer-Education%20%7C%20Civic%20Tech%20%7C%20Community-blue?style=flat-square" />
+</div>
+
 ---
 
 ## About Me
 
-I am a Full-Stack Software Engineer focused on building clear, dependable systems that support real work and real decisions.
+I'm a **Senior Full-Stack & Mobile Engineer** and **Co-Founder at Tenda Tech**, where I lead delivery of web and mobile software solutions for organizations operating under real-world constraints. I also serve as **Digital Platform Manager at The Newberry Institute**, designing and maintaining platforms that support civic education, community engagement, and public-facing initiatives.
 
-I currently work with **The Newberry Institute**, helping design and maintain digital platforms for civic education, community programs, and public-facing initiatives. Alongside this, I co-lead engineering work at **Tenda Tech**, delivering web and mobile systems for organizations operating under real-world constraints.
+I build systems meant to be used, not just deployed. My work spans the full stack—from RESTful APIs and database architecture to responsive frontends and production React Native mobile applications published on both Google Play Store and Apple App Store.
 
-I am intentionally building toward running a consulting firm in the future. That goal shapes how I work today. I care about structure, trade-offs, documentation, and interfaces that make complex information understandable to non-technical users.
+What sets me apart: I translate complex requirements into clear interfaces, measurable outcomes, and maintainable codebases. I've improved user engagement by 20% and reduced load times by 15% through systematic optimization.
 
-I value clean architecture, readable code, and systems that survive real users, imperfect requirements, and long timelines.
-
-- Location: Nairobi, Kenya  
-- Focus: Frontend systems, full-stack delivery, usability under constraints  
-- Core stack: Python, Django, React, TypeScript  
-- Currently improving: Advanced React Native and system design  
-- Personal rule: Dark mode is not optional  
+- 📍 Nairobi, Kenya  
+- 🎓 BSc Computer Science, Laikipia University — *Magna Cum Laude*  
+- 🏗️ Currently building: Scalable mobile experiences with React Native  
+- 🔐 CCNA certified with networking and IoT expertise  
+- 🌙 Dark mode is not optional  
 
 ---
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=KelvinHalx&show_icons=true&hide_border=true&theme=transparent"
+    src="https://github-readme-stats.vercel.app/api?username=KelvinHalx&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
     alt="GitHub stats"
   />
 </div>
@@ -69,27 +73,67 @@ I value clean architecture, readable code, and systems that survive real users, 
 
 ## Tech Stack
 
-Tools I use to design, ship, and maintain production systems:
-
+**Languages & Frameworks**  
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,react,ts,js,nodejs,tailwind,postgres,docker,git,vercel&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,django,react,ts,js,nodejs,tailwind,postgres,docker,git,vercel,flutter" />
 </div>
+
+**Infrastructure & DevOps**  
+<div align="center">
+  <img src="https://img.shields.io/badge/Digital_Ocean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure_CI/CD-0078D4?style=flat-square&logo=azuredevops&logoColor=white" />
+  <img src="https://img.shields.io/badge/CCNA_Certified-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/IoT_Solutions-00A95C?style=flat-square&logo=arduino&logoColor=white" />
+</div>
+
+---
+
+## Professional Experience
+
+### Co-Founder & Senior Full-Stack Software Engineer
+**Tenda Tech** · Jan 2025 – Present · *Remote, Nairobi*
+
+- Co-founded Tenda Tech and lead engineering delivery across web and mobile projects
+- Designed and deployed scalable e-commerce platforms, improving user engagement by 20%
+- Lead Engineer on production React Native applications published to Google Play & Apple App Store
+- Reduced client application load times by 15% through architecture and performance optimization
+- Provide consulting in application development, digital marketing systems, and cybersecurity
+
+### Digital Platform Manager & Software Developer
+**The Newberry Institute** · Jun 2022 – Present · *Georgia, USA (Contract)*
+
+- Architect and maintain digital platforms supporting civic education and community initiatives
+- Design systems that make complex information accessible to non-technical stakeholders
+- Promote health awareness, environmental conservation, and civic engagement through technology
+
+### Full-Stack Developer → Frontend Developer
+**SparePap Limited** · Sep 2022 – Nov 2024 · *Nairobi*
+
+- Built and maintained production web applications using Django, Django REST, and React
+- Deployed and managed applications on Digital Ocean with Azure CI/CD pipelines
+- Developed responsive interfaces with React and Tailwind CSS, collaborating cross-functionally
 
 ---
 
 ## Selected Projects
 
-**IT Connect**  
-A job, attachment, and scholarship platform designed to reduce friction between students and institutions.  
-Built with Laravel for administration and Flutter for cross-platform mobile access.
+<div align="center">
 
-**Attachment Portal**  
-A Django-based system that simplifies how institutions publish attachment and internship opportunities.  
-Focused on speed, clarity, and ease of use for non-technical administrators.
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **IT Connect** | Job, attachment & scholarship platform reducing friction between students and institutions | Laravel · Flutter |
+| **Attachment Portal** | Django system simplifying how institutions publish opportunities — built for non-technical admins | Django · PostgreSQL |
+| **Tafuta App** | Android house-hunting app translating ML recommendations into clear user feedback | Flutter · ML |
+| **Tenda Tech Platforms** | Multiple client e-commerce and mobile solutions delivered through Tenda Tech | React · Django · React Native |
 
-**Tafuta App**  
-An Android house-hunting application that translates machine-learning recommendations into understandable user feedback.  
-Built with performance and real-world usage in mind.
+</div>
+
+---
+
+## Community & Volunteering
+
+- 🎓 **Google Developer Student Club (GDSC)** — Core Team Member, Laikipia University (2020–2021)
+- 💡 Open to volunteering for: Education, Civic Technology, Disaster Relief, Environmental causes, Economic Empowerment
 
 ---
 
@@ -111,19 +155,20 @@ Built with performance and real-world usage in mind.
 
 ---
 
-## Interests
+## What I Believe
 
-- Frontend systems that support judgment and decision-making  
-- Interface design for non-technical users  
-- Internal tools, dashboards, and operational software  
-- Cloud infrastructure and long-term maintainability  
-- Turning messy requirements into usable systems  
+> "I value clean architecture, readable code, and systems that survive real users, imperfect requirements, and long timelines."
+
+- Frontend systems should support judgment and decision-making, not just display data  
+- Non-technical users deserve interfaces that respect their intelligence  
+- Documentation and structure are features, not afterthoughts  
+- The best software is built by people who understand the problem, not just the stack  
 
 ---
 
-## Let’s Connect
+## Let's Connect
 
-I enjoy collaborating with engineers, designers, and organizations that value clarity, structure, and long-term impact.
+I'm always excited to collaborate with engineers, designers, and organizations that value clarity, structure, and long-term impact.
 
 <div align="center">
   <img
