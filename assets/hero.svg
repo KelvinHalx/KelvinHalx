@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Kelvin Wainaina — full-stack engineer and founder of Tenda Tech, Nairobi, Kenya">
+  <style>
+    .sans { font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .ghost { opacity: 0; animation: rise 1.4s cubic-bezier(.2,.7,.2,1) .1s forwards; }
+    .fade { opacity: 0; animation: fade .9s ease forwards; }
+    .d1 { animation-delay: .5s; } .d2 { animation-delay: .9s; } .d3 { animation-delay: 1.3s; } .d4 { animation-delay: 1.7s; }
+    .ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+    .ring.b { animation-delay: .8s; } .ring.c { animation-delay: 1.6s; }
+    .tick { animation: tick 5s steps(1) infinite; }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes pulse { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(2.6); opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F2F0"/>
+      <stop offset="1" stop-color="#E4E4E1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-40%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".10"/>
+    </filter>
+    <clipPath id="card"><rect width="1200" height="460" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="460" fill="url(#bg)"/>
+
+    <!-- top bar -->
+    <rect width="1200" height="44" fill="#111113"/>
+    <text x="32" y="28" class="sans" font-size="14" font-weight="700" fill="#fff" letter-spacing="1">tenda<tspan fill="#8FA6FF">.</tspan>tech</text>
+    <text x="600" y="28" class="mono" font-size="11" fill="#9a9aa0" text-anchor="middle" letter-spacing="3">BUILD · PAY · MOBILE · CLOUD · STAY</text>
+    <text x="1168" y="28" class="mono" font-size="11" fill="#fff" text-anchor="end" letter-spacing="2">NAIROBI ⇄ GEORGIA, USA</text>
+
+    <!-- ghost name -->
+    <g class="ghost">
+      <text x="600" y="290" class="sans" font-size="168" font-weight="800" fill="#D6D6D2" text-anchor="middle" textLength="1130" lengthAdjust="spacingAndGlyphs">KELVIN WAINAINA</text>
+    </g>
+
+    <!-- chapter counter -->
+    <g class="fade d1">
+      <text x="40" y="128" class="sans" font-size="76" font-weight="200" fill="#111113">01</text>
+      <text x="132" y="128" class="sans" font-size="18" font-weight="400" fill="#111113">/05</text>
+    </g>
+
+    <!-- hotspot 1 -->
+    <g class="fade d2">
+      <circle cx="760" cy="128" r="9" fill="none" stroke="#2F5BEA" stroke-width="2" class="ring"/>
+      <circle cx="760" cy="128" r="6" fill="#fff" stroke="#111113" stroke-width="2"/>
+      <line x1="768" y1="128" x2="800" y2="128" stroke="#111113" stroke-width="1"/>
+      <g filter="url(#shadow)"><rect x="800" y="98" width="236" height="60" rx="4" fill="#fff"/></g>
+      <text x="816" y="123" class="sans" font-size="14" font-weight="600" fill="#111113">Full-stack engineer</text>
+      <text x="816" y="143" class="sans" font-size="13" fill="#2F5BEA">Founder · Tenda Tech</text>
+      <text x="1020" y="133" class="sans" font-size="12" fill="#111113" text-anchor="end">▸</text>
+    </g>
+
+    <!-- hotspot 2 -->
+    <g class="fade d3">
+      <circle cx="430" cy="196" r="9" fill="none" stroke="#2F5BEA" stroke-width="2" class="ring b"/>
+      <circle cx="430" cy="196" r="6" fill="#fff" stroke="#111113" stroke-width="2"/>
+      <line x1="422" y1="196" x2="396" y2="196" stroke="#111113" stroke-width="1"/>
+      <g filter="url(#shadow)"><rect x="176" y="166" width="220" height="60" rx="4" fill="#fff"/></g>
+      <text x="192" y="191" class="sans" font-size="14" font-weight="600" fill="#111113">Nairobi · Kenya</text>
+      <text x="192" y="211" class="sans" font-size="13" fill="#2F5BEA">Clients in KE + US</text>
+      <text x="380" y="201" class="sans" font-size="12" fill="#111113" text-anchor="end">▸</text>
+    </g>
+
+    <!-- hotspot 3 -->
+    <g class="fade d4">
+      <circle cx="880" cy="318" r="9" fill="none" stroke="#2F5BEA" stroke-width="2" class="ring c"/>
+      <circle cx="880" cy="318" r="6" fill="#fff" stroke="#111113" stroke-width="2"/>
+      <line x1="888" y1="318" x2="920" y2="318" stroke="#111113" stroke-width="1"/>
+      <g filter="url(#shadow)"><rect x="920" y="288" width="236" height="60" rx="4" fill="#fff"/></g>
+      <text x="936" y="313" class="sans" font-size="14" font-weight="600" fill="#111113">M-Pesa checkout</text>
+      <text x="936" y="333" class="sans" font-size="13" fill="#2F5BEA">Daraja · STK · Card · PayPal</text>
+      <text x="1140" y="323" class="sans" font-size="12" fill="#111113" text-anchor="end">▸</text>
+    </g>
+
+    <!-- identity block -->
+    <g class="fade d2">
+      <text x="40" y="372" class="sans" font-size="30" font-weight="700" fill="#111113">Kelvin · Wainaina</text>
+      <text x="40" y="400" class="sans" font-size="16" fill="#55555c">One engineer, database to deploy.</text>
+      <text x="40" y="428" class="mono" font-size="12" fill="#111113" letter-spacing="1">$ ship --web --mobile --api<tspan class="caret" fill="#2F5BEA">▌</tspan></text>
+    </g>
+
+    <!-- chapter progress -->
+    <g class="fade d4">
+      <text x="540" y="430" class="mono" font-size="10" fill="#77777e" text-anchor="end" letter-spacing="2">SCROLL TO READ</text>
+      <rect x="556" y="425" width="28" height="2" fill="#111113"/>
+      <rect x="590" y="425" width="18" height="2" fill="#B9B9B4"/>
+      <rect x="614" y="425" width="18" height="2" fill="#B9B9B4"/>
+      <rect x="638" y="425" width="18" height="2" fill="#B9B9B4"/>
+      <rect x="662" y="425" width="18" height="2" fill="#B9B9B4"/>
+      <text x="696" y="430" class="mono" font-size="10" fill="#77777e" letter-spacing="2">FIVE CHAPTERS</text>
+    </g>
+
+    <!-- stack -->
+    <g class="fade d3">
+      <text x="1160" y="430" class="mono" font-size="11" fill="#111113" text-anchor="end" letter-spacing="1.5">REACT · TYPESCRIPT · DJANGO · POSTGRESQL</text>
+    </g>
+  </g>
+</svg>
