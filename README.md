@@ -1,71 +1,119 @@
-<div align="center">
+<a href="https://www.tendatech.net/KelvinWainaina">
+  <img src="./assets/hero.svg" width="100%" alt="Kelvin Wainaina — full-stack engineer and founder of Tenda Tech, Nairobi, Kenya" />
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:1a1a2e,100:6C63FF&text=Kelvin%20Ndungu%20Wainaina&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Senior%20Full-Stack%20%26%20Mobile%20Engineer&descAlignY=60&descSize=16" alt="Kelvin Ndungu Wainaina" />
+<p align="center">
+  <a href="https://calendar.app.google/jwKALE3VCsHxELYY7"><img src="https://img.shields.io/badge/Book_a_20--min_call-111113?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a 20-minute call" /></a>
+  <a href="mailto:kelvin.wainaina@tendatech.net"><img src="https://img.shields.io/badge/Send_a_brief-2F5BEA?style=for-the-badge&logo=maildotru&logoColor=white" alt="Send a brief" /></a>
+  <a href="https://www.tendatech.net/KelvinWainaina"><img src="https://img.shields.io/badge/Portfolio-EDEDEA?style=for-the-badge&logo=googlechrome&logoColor=111113" alt="Portfolio" /></a>
+  <a href="https://www.tendatech.net/assets/Kelvin%20N.%20Wainaina%20-%20Resume-CVDWZMJp.pdf"><img src="https://img.shields.io/badge/CV_(PDF)-EDEDEA?style=for-the-badge&logo=readdotcv&logoColor=111113" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/kelvinndungu/"><img src="https://img.shields.io/badge/LinkedIn-EDEDEA?style=for-the-badge&logo=linkedin&logoColor=111113" alt="LinkedIn" /></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=900&color=6C63FF&center=true&vCenter=true&width=620&lines=Co-Founder+%26+Lead+Engineer+%40+Tenda+Tech;Digital+Platform+Manager+%40+The+Newberry+Institute;Python+%C2%B7+Django+%C2%B7+React+%C2%B7+React+Native;Building+software+for+real+decisions" alt="Typing intro" />
+<br />
 
-<a href="https://tendatech.net"><img src="https://img.shields.io/badge/Portfolio-tendatech.net-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white&labelColor=1a1a2e" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/kelvinndungu/"><img src="https://img.shields.io/badge/LinkedIn-kelvinndungu-4ECDC4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e" alt="LinkedIn" /></a>
-<a href="mailto:kelvinwainaina03@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-6C63FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e" alt="Email" /></a>
+> **Hire me to lead a build, rescue a project that has stalled, or own the engineering behind a product your business depends on.**
+> You get one person accountable from the database to the deploy — React and TypeScript on the front, Django and PostgreSQL behind it, M-Pesa wired in, and the servers run by the same hands that wrote the code.
 
-</div>
+<br />
 
----
+## `02 / 05` &nbsp;How I ship, in five terms
 
-## 👋 About me
+|  |  |
+|:--|:--|
+| **`SCOPE`** | A written brief *is* the work. I deliver it — or I tell you early that I can't. |
+| **`STACK`** | React + TypeScript on the front, Django + PostgreSQL behind it. One accountable engineer. |
+| **`PAYMENTS`** | M-Pesa, card and PayPal wired into the product — not bolted on after launch. |
+| **`OPS`** | Docker, backups, mail and S3, run by the same person who wrote the code. |
+| **`STAY`** | Launch is day one. I keep the system patched, documented and improving. |
 
-I build software where messy requirements meet real users — web platforms, mobile apps and the systems behind them. I care about shipping things people actually use, and about making complex information simple to act on.
+<br />
 
-- 🚀 **Co-Founder & Lead Engineer, [Tenda Tech](https://tendatech.net)** *(Jan 2025 – present)* — I architect and ship production React Native apps on Google Play and the App Store, plus e-commerce platforms and digital systems for clients. Our work has lifted client user engagement by **20%** and cut load times by **15%**.
-- 🏛️ **Digital Platform Manager, The Newberry Institute** — I design civic-education platforms that turn institutional knowledge into tools non-technical communities can use.
-- 🛠️ **Previously, SparePap Limited** *(2 years)* — grew from Frontend to Full-Stack Developer, building with Django, React and Tailwind CSS, deployed on DigitalOcean with Azure CI/CD pipelines.
-- 🤝 **Community** — former GDSC Core Team member at Laikipia University. Always open to work in education, civic tech, disaster relief and economic empowerment.
+<img src="./assets/numbers.svg" width="100%" alt="4 client platforms live, clients in Kenya and the US, one owner from database to deploy, 4 Cisco credentials" />
 
----
+<br />
 
-## 🧰 Tech stack
+## `03 / 05` &nbsp;Selected work — products I lead at Tenda Tech
 
-<div align="center">
+| | Product | For | What it does | Built with |
+|:-:|:--|:--|:--|:--|
+| 🟢 | **[Eleven Buddies](https://www.tendatech.net/projects/henken)** | Henken Wine Agency · Nairobi | Online wine shop, back office and rider workflow — all paid through **M-Pesa** | React · TypeScript · Tailwind · TanStack Query |
+| 🟢 | **[CarBattery24](https://www.tendatech.net/projects/carbattery24)** | CarBattery24 · Nairobi | Battery store built for the shortest path from search to order, with **WhatsApp checkout** | React · TypeScript · Vite · Tailwind |
+| 🟢 | **[The Newberry Institute](https://www.tendatech.net/projects/newberry-institute)** | Nonprofit · Hawkinsville, GA | A home for a nonprofit working from rural Georgia to Kenya, plus a dashboard for the whole team | React · TypeScript · Vite · TanStack Query |
+| 🟢 | **[Hawkinsville Supporting Hands](https://www.tendatech.net/projects/hawkinsville-supporting-hands)** | Charity · Hawkinsville, GA | A site the volunteers update themselves — from food drives to photo albums | React · TypeScript · Vite · React Router |
+| 🟡 | **[Build & Boast](https://www.tendatech.net/projects/build-and-boast)** | Roofing & construction · Nairobi | New web home for a Kenyan construction company — in build, holding page live | Next.js · React · Tailwind |
 
-**Languages & frameworks**
+<sub>🟢 live &nbsp;·&nbsp; 🟡 in build &nbsp;·&nbsp; full case studies at <a href="https://www.tendatech.net/projects">tendatech.net/projects</a></sub>
 
-<img src="https://skillicons.dev/icons?i=python,django,ts,js,react,nodejs,flutter,tailwind,html,css&perline=10" alt="Languages and frameworks" />
+<details>
+<summary><b>Earlier projects</b></summary>
+<br />
 
-**Data, cloud & tooling**
+- **IT Connect** — jobs, attachments and scholarships platform · *Laravel · Flutter*
+- **Attachment Portal** — internship applications for students and institutions · *Python · Django*
+- **Tafuta App** — house hunting with on-device ML recommendations · *Android · TensorFlow Lite*
 
-<img src="https://skillicons.dev/icons?i=postgres,docker,azure,githubactions,vercel,git&perline=10" alt="Data, cloud and tooling" />
+</details>
 
-</div>
+<br />
 
----
+## `04 / 05` &nbsp;Toolbox — the stack I ship with every week
 
-## 🎓 Education & certifications
+<table>
+  <tr>
+    <td width="170"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,ts,js,java,php&theme=light" height="40" alt="Python, TypeScript, JavaScript, Java, PHP" /></td>
+  </tr>
+  <tr>
+    <td><b>Frameworks</b></td>
+    <td><img src="https://skillicons.dev/icons?i=django,flask,react,angular,vue,laravel&theme=light" height="40" alt="Django, Flask, React, React Native, Angular, Vue, Laravel" /></td>
+  </tr>
+  <tr>
+    <td><b>Data & infra</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,redis,docker,vercel,linux,aws&theme=light" height="40" alt="PostgreSQL, Redis, Docker, Vercel, Linux VPS, S3" /></td>
+  </tr>
+  <tr>
+    <td><b>Integrations</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/M--Pesa_Daraja-111113?style=flat-square&logoColor=white" alt="M-Pesa Daraja" />
+      <img src="https://img.shields.io/badge/STK_Push_·_Paybill-111113?style=flat-square" alt="STK Push and Paybill" />
+      <img src="https://img.shields.io/badge/Paystack-111113?style=flat-square&logo=paystack&logoColor=white" alt="Paystack" />
+      <img src="https://img.shields.io/badge/PayPal-111113?style=flat-square&logo=paypal&logoColor=white" alt="PayPal" />
+      <img src="https://img.shields.io/badge/Africa's_Talking_SMS-111113?style=flat-square" alt="Africa's Talking SMS" />
+      <img src="https://img.shields.io/badge/WhatsApp-111113?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+      <img src="https://img.shields.io/badge/Firebase_Auth-111113?style=flat-square&logo=firebase&logoColor=white" alt="Firebase Auth" />
+      <img src="https://img.shields.io/badge/REST_·_GraphQL-111113?style=flat-square&logo=graphql&logoColor=white" alt="REST and GraphQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React_Native-2F5BEA?style=flat-square&logo=react&logoColor=white" alt="React Native" />
+      <img src="https://img.shields.io/badge/App_Store-2F5BEA?style=flat-square&logo=appstore&logoColor=white" alt="App Store" />
+      <img src="https://img.shields.io/badge/Google_Play-2F5BEA?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" />
+      <img src="https://img.shields.io/badge/TestFlight_·_CI-2F5BEA?style=flat-square" alt="TestFlight and CI" />
+    </td>
+  </tr>
+</table>
 
-| | |
-|---|---|
-| 🎓 **BSc Computer Science** | Laikipia University — *Magna Cum Laude* |
-| 📡 **Cisco CCNA** | Switching, Routing & Wireless Essentials |
-| 🌐 **Cisco IoT** | Introduction to IoT |
+<br />
 
----
+### Where I've shipped
 
-## 📊 GitHub activity
+```text
+2025 ─ now   Co-Founder & Senior Full-Stack Engineer ··· Tenda Tech              Nairobi, KE
+2022 ─ now   Digital Platform Manager (Consultant) ····· The Newberry Institute  Georgia, US
+2022 ─ 2024  Software Developer (Full Stack) ··········· Sparepap Limited        Nairobi, KE
+2023         Consultant, Full-Stack Developer ·········· GET BODA (Fleet)        Nairobi, KE
+2022         Consultant, Web Developer — Union Portal ·· KMPDU                   Nairobi, KE
+```
 
-<div align="center">
+<sub>Agencies, product companies, a national union and nonprofits. &nbsp;🎓 BSc Computer Science, Laikipia University &nbsp;·&nbsp; 🛡️ Cisco: CCNA Intro to Networks · CCNA SRWE · Intro to IoT · Intro to Cybersecurity — <a href="https://www.credly.com/users/kelvinndunguwainaina/badges">verify on Credly</a></sub>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KelvinHalx&show_icons=true&hide_border=true&bg_color=1a1a2e&title_color=6C63FF&icon_color=4ECDC4&text_color=e0e0e0" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KelvinHalx&layout=compact&hide_border=true&bg_color=1a1a2e&title_color=6C63FF&text_color=e0e0e0" alt="Top languages" />
+<br /><br />
 
-</div>
+<a href="https://calendar.app.google/jwKALE3VCsHxELYY7">
+  <img src="./assets/cta.svg" width="100%" alt="Have something to build? Book a 20-minute call." />
+</a>
 
----
-
-<div align="center">
-
-**Have a product to build or a problem worth solving? Let's talk.**
-
-<img src="https://komarev.com/ghpvc/?username=KelvinHalx&label=Profile%20views&color=6C63FF&style=flat-square" alt="Profile views" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:6C63FF,100:1a1a2e" alt="" />
-
-</div>
+<p align="center"><sub><a href="mailto:kelvin.wainaina@tendatech.net">kelvin.wainaina@tendatech.net</a> &nbsp;·&nbsp; <a href="https://www.tendatech.net">tendatech.net</a> &nbsp;·&nbsp; Nairobi ⇄ Georgia, USA</sub></p>
